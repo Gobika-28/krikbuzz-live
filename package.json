@@ -1,0 +1,31 @@
+{
+  "name": "krikbuzz-live",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --env-file=.env server/index.js",
+    "dev:client": "vite client --config client/vite.config.js",
+    "build": "vite build client --config client/vite.config.js",
+    "test": "node --test test/unit.test.js",
+    "test:contract": "node --test test/contract.test.js",
+    "loadtest": "node scripts/loadtest.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "bcryptjs": "^3.0.3",
+    "express": "^5.3.0",
+    "ioredis": "^6.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.6",
+    "web-push": "^4.0.0",
+    "ws": "^8.23.4"
+  }
+}
