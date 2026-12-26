@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f5; color: #14201b; }
+.app { max-width: 640px; margin: 0 auto; padding: 0 12px 24px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+h1 { font-size: 1.2rem; } h2 { font-size: 1rem; margin-top: 0; }
+button, input { font: inherit; border-radius: 8px; padding: 10px 14px; min-height: 44px; }
+input { border: 1px solid #7a8a82; width: 100%; min-width: 0; }
+button { border: 0; background: #0b5d3b; color: #fff; cursor: pointer; }
+button:disabled { opacity: .55; cursor: default; }
+button[aria-pressed=true] { opacity: 1; outline: 3px solid #e0a100; }
+button.link { background: none; color: #0b5d3b; text-decoration: underline; padding: 6px; }
+:focus-visible { outline: 3px solid #1a73e8; outline-offset: 2px; }
+.board { background: #0b5d3b; color: #fff; border-radius: 12px; padding: 14px; }
+.score { font-size: 2.6rem; font-weight: 700; }
+.status { display: block; text-align: right; font-size: .85rem; }
+.status.reconnecting { color: #ffd666; }
+nav { display: flex; gap: 6px; position: sticky; top: 0; background: #f4f6f5; padding: 10px 0; }
+nav button { flex: 1; background: #dfe7e3; color: #14201b; }
+nav button[aria-current] { background: #0b5d3b; color: #fff; }
+.card { display: flex; flex-direction: column; gap: 10px; background: #fff; border-radius: 12px; padding: 14px; margin: 10px 0; }
+.card p { margin: 0; }
+.row { display: flex; gap: 8px; } .row > button { flex-shrink: 0; flex-grow: 1; } .row input + button { flex-grow: 0; }
+.feed { list-style: none; padding: 0; }
+.feed li { display: flex; gap: 10px; align-items: center; background: #fff; border-radius: 10px; padding: 10px; margin-bottom: 6px; }
+.chip { flex: 0 0 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: #dfe7e3; font-weight: 700; }
+.chip.four { background: #1d5fbf; color: #fff; } .chip.out { background: #b3261e; color: #fff; }
+.chat { list-style: none; padding: 0; margin: 0; max-height: 45vh; overflow-y: auto; }
+.chat li { padding: 5px 0; overflow-wrap: anywhere; }
+.error { color: #b3261e; }
+.empty { text-align: center; }
+.ai { margin-left: 6px; padding: 1px 5px; border-radius: 4px; background: #e8e0ff; color: #3d2a80; }
+.alerts { margin: 8px 0 0; text-align: right; }
+.alerts button[aria-pressed=true] { outline: none; }
